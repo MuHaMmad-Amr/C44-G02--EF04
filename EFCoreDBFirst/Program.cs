@@ -7,7 +7,7 @@ namespace EFCoreDBFirst
     {
         static void Main(string[] args)
         {
-            // Scaffold-DbContext
+            //  Scaffold-DbContext
             // -Conncection "Server=LENOVO;database=Northwind;Trusted_Connection=True;trustServerCertificate=True"
             // -provider "Microsoft.EntityFrameworkCore.SqlServer"
             // -Context "myDbContext" - ContextDir "Contexts" -OutputDir "Models" -tables "Products" , "Categories" , "Orders"
